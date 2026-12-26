@@ -1,0 +1,10 @@
+{
+	"id": "evernote-decryptor-rc2",
+	"name": "Evernote Decryptor RC2",
+	"version": "2.3.0",
+	"minAppVersion": "1.13.0",
+	"description": "Decrypt Evernote secrets, including legacy RC2 notes.",
+	"author": "ch33gt",
+	"authorUrl": "https://github.com/ch33gt",
+	"isDesktopOnly": false
+}
